@@ -229,6 +229,7 @@ user_pref("general.smoothScroll.msdPhysics.enabled", false); // [FF122+ Nightly]
 // Enter your personal overrides below this line:
 
 user_pref("media.ffmpeg.vaapi.enabled", true);
+user_pref("browser.startup.page", 3);
 
 // PREF: disable Firefox Sync
 user_pref("identity.fxaccounts.enabled", false);
